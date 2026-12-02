@@ -1,0 +1,22 @@
+Classify the chess piece shown in the image. The allowed labels are: pawn, rook, bishop, knight, queen, king.
+Here are labeled examples.
+Example 1: <image> Label: bishop
+Example 2: <image> Label: knight
+Example 3: <image> Label: knight
+Example 4: <image> Label: pawn
+Example 5: <image> Label: queen
+Example 6: <image> Label: king
+Example 7: <image> Label: bishop
+Example 8: <image> Label: rook
+Example 9: <image> Label: rook
+Example 10: <image> Label: pawn
+Example 11: <image> Label: knight
+Example 12: <image> Label: queen
+Example 13: <image> Label: pawn
+Example 14: <image> Label: king
+Example 15: <image> Label: bishop
+Example 16: <image> Label: king
+Example 17: <image> Label: rook
+Example 18: <image> Label: queen
+Now classify this image: <image>
+Answer with exactly one label from the allowed labels and nothing else.

@@ -1,0 +1,3 @@
+Classify the chess piece shown in the image. The allowed labels are: pawn, rook, bishop, knight, queen, king.
+<image>
+Answer with exactly one label from the allowed labels and nothing else.

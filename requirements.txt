@@ -1,0 +1,11 @@
+# Runs inside a Linux (WSL2 Ubuntu-24.04) venv; vLLM has no native Windows build.
+vllm==0.25.1
+# vLLM plugin that registers LLaVA-OneVision-2.5 (pinned commit, linked from the model card)
+ov-streaming @ git+https://github.com/Kagura-0001/onevision-streaming.git@777c0ab3e923a1852d9b58af6dfb4f403d755589
+transformers>=5.7.0,<5.10
+bitsandbytes
+python-dotenv
+pandas
+openpyxl
+matplotlib
+scikit-learn

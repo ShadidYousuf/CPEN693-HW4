@@ -1,0 +1,13 @@
+dataset,model,setting,images,accuracy,accuracy_without_examples,invalid_replies,seconds
+chess,LLaVA-OneVision-2.5-4B,zero,556,71.76,71.75,0,41.39
+chess,LLaVA-OneVision-2.5-4B,few,538,93.31,93.31,0,29.14
+chess,Qwen3-VL-8B,zero,556,67.81,67.84,0,122.98
+chess,Qwen3-VL-8B,few,538,88.85,88.85,0,266.21
+chess,Gemma-4-E4B,zero,556,62.95,63.01,0,45.88
+chess,Gemma-4-E4B,few,538,71.56,71.56,0,42.54
+rvlcdip,LLaVA-OneVision-2.5-4B,zero,39948,50.50,50.50,151,6878.22
+rvlcdip,LLaVA-OneVision-2.5-4B,few,39948,64.34,64.34,195,22170.02
+rvlcdip,Qwen3-VL-8B,zero,39948,59.54,59.54,710,12460.48
+rvlcdip,Qwen3-VL-8B,few,39948,73.82,73.82,129,7878.51
+rvlcdip,Gemma-4-E4B,zero,39948,50.49,50.49,1189,2868.61
+rvlcdip,Gemma-4-E4B,few,39948,67.51,67.51,52,3480.72

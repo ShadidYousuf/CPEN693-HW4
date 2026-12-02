@@ -1,0 +1,52 @@
+Classify the type of the scanned document shown in the image. The allowed labels are: letter, form, email, handwritten, advertisement, scientific report, scientific publication, specification, file folder, news article, budget, invoice, presentation, questionnaire, resume, memo.
+Here are labeled examples.
+Example 1: <image> Label: news article
+Example 2: <image> Label: budget
+Example 3: <image> Label: memo
+Example 4: <image> Label: presentation
+Example 5: <image> Label: presentation
+Example 6: <image> Label: resume
+Example 7: <image> Label: questionnaire
+Example 8: <image> Label: scientific publication
+Example 9: <image> Label: email
+Example 10: <image> Label: file folder
+Example 11: <image> Label: file folder
+Example 12: <image> Label: presentation
+Example 13: <image> Label: questionnaire
+Example 14: <image> Label: news article
+Example 15: <image> Label: specification
+Example 16: <image> Label: advertisement
+Example 17: <image> Label: specification
+Example 18: <image> Label: invoice
+Example 19: <image> Label: handwritten
+Example 20: <image> Label: news article
+Example 21: <image> Label: letter
+Example 22: <image> Label: handwritten
+Example 23: <image> Label: scientific publication
+Example 24: <image> Label: invoice
+Example 25: <image> Label: scientific report
+Example 26: <image> Label: email
+Example 27: <image> Label: form
+Example 28: <image> Label: memo
+Example 29: <image> Label: budget
+Example 30: <image> Label: handwritten
+Example 31: <image> Label: questionnaire
+Example 32: <image> Label: form
+Example 33: <image> Label: resume
+Example 34: <image> Label: advertisement
+Example 35: <image> Label: form
+Example 36: <image> Label: scientific report
+Example 37: <image> Label: memo
+Example 38: <image> Label: email
+Example 39: <image> Label: letter
+Example 40: <image> Label: resume
+Example 41: <image> Label: letter
+Example 42: <image> Label: invoice
+Example 43: <image> Label: file folder
+Example 44: <image> Label: scientific publication
+Example 45: <image> Label: specification
+Example 46: <image> Label: budget
+Example 47: <image> Label: advertisement
+Example 48: <image> Label: scientific report
+Now classify this image: <image>
+Answer with exactly one label from the allowed labels and nothing else.

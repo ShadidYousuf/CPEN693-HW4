@@ -1,0 +1,3 @@
+Classify the type of the scanned document shown in the image. The allowed labels are: letter, form, email, handwritten, advertisement, scientific report, scientific publication, specification, file folder, news article, budget, invoice, presentation, questionnaire, resume, memo.
+<image>
+Answer with exactly one label from the allowed labels and nothing else.
